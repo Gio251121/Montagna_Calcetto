@@ -1,0 +1,40 @@
+<?php
+
+ class CampoDaCalcio
+{
+    private string $nome;
+    private int $spettatori;
+
+    private string $url;
+
+    public function __construct(string $nome, int $spettatori, string $url){
+        $this->nome = $nome;
+        $this->spettatori = $spettatori;
+        $this->url = $url;
+    }
+
+    public function getNome() : string{
+        return $this->nome;
+    }
+
+    public function getSpettatori() : int{
+
+        return $this->spettatori;
+    }
+
+    public function getUrl() : string{
+        return $this->url;
+    }
+
+    public function __toString() : string{
+        return "Campo da calcio: " . $this->nome . " Spettatori: " . $this->spettatori . " Url: " . $this->url;
+    }
+
+
+
+}
+
+
+
+
+
